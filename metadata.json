@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Career Intelligence & Talent Discovery Ecosystem",
+  "description": "AI-powered career intelligence, evidence-backed living portfolios, skill gap roadmaps, opportunity matching, and skills-first talent discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
